@@ -1,0 +1,9 @@
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.20
+chromadb>=0.4.22
+transformers>=4.36.0
+torch>=2.1.0
+pandas>=2.0.0
+gradio>=4.15.0
+python-dotenv>=1.0.0
